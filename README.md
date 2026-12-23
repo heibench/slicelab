@@ -170,7 +170,7 @@ is that **silence must never read as success**, and the case record for how ofte
 that is violated — including by us — is at <https://heibench.com/silence.html>.
 
 Siblings: [`prusaslicer-py`](https://github.com/heibench/prusaslicer-py) (a
-narrow single-engine PrusaSlicer driver, maintained separately),
+narrow single-engine PrusaSlicer driver, archived December 2026),
 [`orlab`](https://github.com/heibench/orlab) (OpenRocket),
 [`partspec`](https://github.com/heibench/partspec) (CAD-as-code parts),
 [`netspec`](https://github.com/heibench/netspec) (PCB connectivity),

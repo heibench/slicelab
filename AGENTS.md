@@ -206,8 +206,8 @@ past-tense verb leading a non-zero run reads green to a human skimming CI logs.
 
 Siblings, deliberately non-overlapping:
 
-- `prusaslicer-py` — a narrow, finished, single-engine PrusaSlicer driver. It is
-  **maintained separately and slicelab does not import it** (org section 5: the
+- `prusaslicer-py` — a narrow, single-engine PrusaSlicer driver, archived
+  December 2026. **slicelab does not import it** (org section 5: the
   stable surface is never the Python API). Two files' worth of Flatpak path
   handling were copied with attribution and one fix; see D19.
 - `partspec` — verifies CAD-as-code parts. `netspec` — PCB connectivity.
